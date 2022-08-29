@@ -7,7 +7,7 @@ below is an explanation of what you will find in that file.
 
 ```bash
     # 1.
-    # I could not get win10, it needs beyound wmp11 so I am using winxp, win7 still doese not get called for every package
+    # I could not get win10, it needs beyond wmp11 so I am using winxp, win7 still does not get called for every package
     # Win32
     if [ -d ~/win32 ]; then rm -rf ~/win32; fi
     mkdir -p ~/win32;
@@ -49,9 +49,10 @@ below is an explanation of what you will find in that file.
     WINEARCH=win32 WINEPREFIX=~/win32 winetricks --unattended mfc120
     WINEARCH=win32 WINEPREFIX=~/win32 winetricks --unattended mfc140
 
-    wineserver -k -s; wineserver -k; WINEARCH=win32 WINEPREFIX=~/win32 wineboot -u; wine winecfg -v winxp;
-    
-    WINEARCH=win32 WINEPREFIX=~/win32 winetricks --unattended -q dotnet472; # does not work in wine fully: fails dotnet48; installs all previous versoins it can
+    wineserver -k -s; wineserver -k; WINEARCH=win32 WINEPREFIX=~/win32 wineboot -u; wine winecfg -v WinXP;
+
+    # does not work in wine fully: fails dotnet48; installs all previous versions it can
+    WINEARCH=win32 WINEPREFIX=~/win32 winetricks --unattended -q dotnet472; 
 
     # HERE
     
