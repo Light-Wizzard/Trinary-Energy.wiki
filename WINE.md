@@ -1,4 +1,4 @@
-# Wine
+# WINE
 
 Window Integration and Not Emulation.
 
